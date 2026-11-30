@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>درع الوعي السيبراني | منصة السلامة الرقمية</title>
+    <link rel="stylesheet" href="web_projrct.css">
+</head>
+<body>
+
+    <!-- الشريط العلوي -->
+    <header class="navbar">
+        <div class="logo">🛡️ درع <span>الوعي</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">البداية</a></li>
+                <li><a href="#guide">دليل الحماية</a></li>
+                <li><a href="#quiz">اختبر وعيك</a></li>
+                <li><a href="#emergency">خطة الطوارئ</a></li>
+                <li><a href="comparison.html">كشف المواقع المزيفة</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- الواجهة الرئيسية -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="badge">أمانك الرقمي يبدأ بوعيك</span>
+            <h1>نحمي المجتمع من الاحتيال والهجمات الإلكترونية</h1>
+            <p>منصة تعليمية وتوعوية مبسطة تساعد الأفراد والأسر على تأمين حساباتهم، وكشف الرسائل المزيفة، وتصفح الإنترنت بأمان.</p>
+        </div>
+    </section>
+
+    <!-- قسم دليل الحماية -->
+    <section class="container" id="guide">
+        <h2 class="section-title">دليل الحماية الرقمية الأساسي</h2>
+        <p class="section-subtitle">خطوات عملية بسيطة تضمن لك حماية بنسبة 99% ضد الاختراقات الشائعة.</p>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="icon">🔐</div>
+                <h3>كلمات مرور قوية وفريدة</h3>
+                <p>استخدم مزيجاً من الأحرف الكبيرة والصغيرة والأرقام والرموز (12 خانة على الأقل)، وتجنب تكرار نفس كلمة المرور في أكثر من حساب.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">📱</div>
+                <h3>المصادقة الثنائية (2FA)</h3>
+                <p>فعّل ميزة التحقق بخطوتين في جميع حساباتك البنكية والاجتماعية؛ فهي خط الدفاع الثاني حتى لو سُرقت كلمة مرورك.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎣</div>
+                <h3>كشف التصيد (Phishing)</h3>
+                <p>لا تضغط على الروابط المجهولة التي تدّعي فوزك بجائزة أو تطلب تحديث بياناتك البنكية بشكل عاجل. تحقق دائماً من عنوان المرسل.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🔄</div>
+                <h3>التحديث المستمر للأنظمة</h3>
+                <p>تحديثات الهاتف والكمبيوتر لا تضيف ميزات فقط، بل تُغلق ثغرات أمنية خطيرة يستغلها المخترقون للوصول لبياناتك.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الاختبار السريع (Pure CSS Hover Cards) -->
+    <section class="quiz-section" id="quiz">
+        <div class="container">
+            <h2 class="section-title">اختبر وعيك الأمني</h2><p class="section-subtitle">اختر البطاقة، فكّر في الإجابة، ثم اضغط على «اكشف الإجابة» لمعرفة الحل والتفسير.</p>
+            <div class="quiz-grid">
+                
+                <article class="quiz-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="question">
+                        <span>سؤال 1</span>
+                        <p>وصلتك رسالة SMS من رقم غريب تخبرك بتجميد حسابك البنكي وتطلب الضغط على رابط لتفعيله. ماذا تفعل؟</p>
+                        <button class="reveal-btn" type="button">اكشف الإجابة</button>
+                    </div>
+                    <div class="answer" aria-hidden="true">
+                        <strong>✅ الإجابة الصحيحة</strong>
+                        <p>تجاهل الرسالة ولا تفتح الرابط. تواصل مع البنك عبر تطبيقه أو رقمه الرسمي للتحقق من حالة الحساب.</p>
+                        <button class="hide-answer-btn" type="button">العودة إلى السؤال</button>
+                    </div>
+                </article>
+
+                <article class="quiz-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="question">
+                        <span>سؤال 2</span>
+                        <p>ما الإجراء الأفضل لحماية بريدك الإلكتروني الأساسي إذا حصل شخص على كلمة مرورك؟</p>
+                        <button class="reveal-btn" type="button">اكشف الإجابة</button>
+                    </div>
+                    <div class="answer" aria-hidden="true">
+                        <strong>✅ الإجابة الصحيحة</strong>
+                        <p>فعّل المصادقة الثنائية، ويفضّل استخدام تطبيق مصادقة، مع كلمة مرور طويلة وفريدة للبريد.</p>
+                        <button class="hide-answer-btn" type="button">العودة إلى السؤال</button>
+                    </div>
+                </article>
+
+                <article class="quiz-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="question">
+                        <span>سؤال 3</span>
+                        <p>اتصلت بشبكة Wi-Fi مجانية في مقهى عام. هل من الأفضل إجراء تحويل بنكي الآن؟</p>
+                        <button class="reveal-btn" type="button">اكشف الإجابة</button>
+                    </div>
+                    <div class="answer" aria-hidden="true">
+                        <strong>✅ الإجابة الصحيحة</strong>
+                        <p>تجنّب المعاملات الحساسة على الشبكات العامة غير الموثوقة، واستخدم شبكة موثوقة أو بيانات الهاتف.</p>
+                        <button class="hide-answer-btn" type="button">العودة إلى السؤال</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم خطة الطوارئ: ماذا تفعل إذا تعرضت للاختراق؟ -->
+    <section class="container" id="emergency">
+        <h2 class="section-title">خطة الطوارئ: ماذا تفعل إذا تعرضت للاختراق؟</h2>
+        <p class="section-subtitle">التصرف السريع والهادئ في الدقائق الأولى يقلل الأضرار ويحميك من فقدان باقي حساباتك.</p>
+
+        <div class="cards-grid">
+            <div class="card">
+                <div class="icon">📶</div>
+                <h3>1. افصل الإنترنت فوراً</h3>
+                <p>اقطع اتصال الجهاز المصاب بشبكة الواي فاي أو البيانات لمنع البرمجية الخبيثة من إرسال بياناتك أو الانتشار إلى أجهزة أخرى على نفس الشبكة.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🔑</div>
+                <h3>2. غيّر كلمات المرور من جهاز آمن</h3>
+                <p>استخدم جهازاً آخر سليماً لتغيير كلمات مرور بريدك الإلكتروني الأساسي وحساباتك البنكية والاجتماعية، خاصة إذا كنت تستخدم نفس كلمة المرور.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🚪</div>
+                <h3>3. أنهِ جميع الجلسات النشطة</h3>
+                <p>ادخل إلى إعدادات الأمان في حساباتك واختر "تسجيل الخروج من جميع الأجهزة"، وألغِ صلاحيات أي تطبيقات غريبة مرتبطة بحسابك.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🧹</div>
+                <h3>4. افحص جهازك وتواصل مع البنك</h3>
+                <p>أجرِ فحصاً شاملاً للجهاز بمضاد فيروسات محدث، وإذا كانت هناك بيانات بنكية معرضة للخطر تواصل مع البنك فوراً لإيقاف البطاقة.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الانتقال للصفحة الثانية (دليل كشف التزييف) -->
+    <section class="container" id="fake-check">
+        <div class="cta-box">
+            <span class="badge">أداة الفحص البصري</span>
+            <h2>كيف تميّز بين الموقع الحقيقي والموقع المزيف؟</h2>
+            <p>المحتالون يصممون صفحات مطابقة للبنوك والمنصات الشهيرة لسرقة بياناتك. تصفح جدول المقارنة التفاعلي لتتعلم 5 علامات تكشف أي رابط مشبوه في ثوانٍ.</p>
+            <a href="comparison.html" class="btn primary-btn">انتقل إلى دليل كشف المواقع المزيفة ←</a>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer>
+        <p>منصة درع الوعي السيبراني <br>غيداء الكولي<br> نورة عبدالباري <br>
+        قسم امن سيبراني</p>
+    </footer>
+
+    <script src="script.js"></script>\n</body>
+</html>

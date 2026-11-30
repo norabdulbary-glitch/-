@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كشف المواقع المزيفة | درع الوعي السيبراني</title>
+    <link rel="stylesheet" href="web_projrct.css">
+</head>
+<body>
+
+    <!-- الشريط العلوي -->
+    <header class="navbar">
+        <div class="logo">🛡️ درع <span>الوعي</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">البداية</a></li>
+                <li><a href="web_project.html#guide">دليل الحماية</a></li>
+                <li><a href="web_project.html#quiz">اختبر وعيك</a></li>
+                <li><a href="comparison.html" class="active">كشف المواقع المزيفة</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- عنوان الصفحة الثانية -->
+    <section class="page-header">
+        <div class="container">
+            <span class="badge">مقارنة عملية</span>
+            <h1>الفرق بين الموقع الآمن والموقع الاحتيالي</h1>
+            <p>استخدم هذه المعايير الخمسة لفحص أي رابط يصلك قبل إدخال كلمة المرور أو بياناتك البنكية.</p>
+        </div>
+    </section>
+
+    <!-- جدول المقارنة -->
+    <section class="container">
+        <div class="table-wrapper">
+            <table class="security-table">
+                <thead>
+                    <tr>
+                        <th>معيار الفحص</th>
+                        <th class="safe-col">✅ الموقع الأصلي الآمن</th>
+                        <th class="danger-col">❌ الموقع المزيف (الاحتيالي)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>بروتوكول الاتصال</strong></td>
+                        <td>يبدأ بـ <code>https://</code> ويظهر بجانبه رمز القفل المغلق في المتصفح.</td>
+                        <td>يبدأ غالباً بـ <code>http://</code> أو يظهر تحذير "غير آمن" باللون الأحمر.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>اسم النطاق (Domain)</strong></td>
+                        <td>مكتوب بدقة وإملاء سليم مثل: <code>paypal.com</code></td>
+                        <td>يحتوي على تلاعب بالأحرف مثل: <code>paypa1.com</code> أو <code>paypal-login.net</code></td>
+                    </tr>
+                    <tr>
+                        <td><strong>أسلوب الرسالة</strong></td>
+                        <td>لغة رسمية واضحة، وتخاطبك باسمك المسجل لديهم دون استعجال.</td>
+                        <td>لغة تهديد واستعجال مثل: "سيتم إغلاق حسابك خلال ساعتين! اضغط فوراً".</td>
+                    </tr>
+                    <tr>
+                        <td><strong>البيانات المطلوبة</strong></td>
+                        <td>لا يطلب كلمة المرور أو رمز التحقق (OTP) عبر روابط خارجية.</td>
+                        <td>يطلب إدخال الرقم السري للبطاقة أو رمز التحقق مباشرة في صفحة خارجية.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>جودة التصميم والروابط</strong></td>
+                        <td>جميع الأزرار والقوائم وسياسات الخصوصية تعمل بشكل طبيعي.</td>
+                        <td>أغلب الروابط الجانبية معطلة، ويوجد أخطاء إملائية أو صور مشوشة.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="back-btn-area">
+            <a href="web_project.html" class="btn secondary-btn">→ العودة إلى دليل الحماية</a>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer>
+          <p>  منصة درع الوعي السيبراني <br> نورة عبدالباري <br> غيداء الكولي <br> 
+        قسم امن سيبراني 
+         </p>
+    </footer>
+
+    <script src="script.js"></script>\n</body>
+</html>
